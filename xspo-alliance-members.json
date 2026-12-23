@@ -1122,6 +1122,11 @@
         "pool_id": "05527596a917cb9eee5c7db6f2bc4781ba46dab3ed020906df173969",
         "member_since": "2026-07-13",
         "name": "HAVN (Haven Stake Pool)"
+      },
+      "291": {
+        "pool_id": "95e81a695eb880668a5c5a73311e208782a02efdad9905c6f079d458",
+        "member_since": "2026-12-23",
+        "name": "PAO (Pao Pool)"
       }
     }
   }
